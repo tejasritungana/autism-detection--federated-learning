@@ -44,19 +44,8 @@ python server.py
 python client.py
 ```
 
-## Team
-
-| Name | GitHub | Contribution |
-|---|---|---|
-| Saradajarugubilli | [@Saradajarugubilli](https://github.com/Saradajarugubilli) | _[what she did]_ |
-| Tejasri Tungana | [@tejasritungana](https://github.com/tejasritungana) | _[what you did]_ |
-| _[Other teammates]_ | | |
-
-## Acknowledgements
-
-Group project. The original code was developed with our team in [Saradajarugubilli/autism-detection-fl](https://github.com/Saradajarugubilli/autism-detection-fl).
-
 ## Limitations
 
 - Not a medical device and not a diagnosis.
 - Federated learning runs locally; only the prediction app is hosted online.
+
