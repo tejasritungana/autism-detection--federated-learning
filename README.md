@@ -5,6 +5,8 @@ This project is an AI-based Autism Severity Detection system that uses Federated
 
 The system combines Machine Learning, Federated Learning, and a user-friendly Streamlit interface to assist in early screening.
 
+Disclaimer: This is an educational screening tool. It is not a medical diagnosis. Please consult a qualified doctor.
+
 ---
 
 ## Live demo
@@ -54,6 +56,20 @@ autism-detection-fl/
 
 
 ---
+
+## Project files
+
+| File | Purpose |
+|---|---|
+| `app.py` | Streamlit web app |
+| `predict.py` | Severity prediction and pattern detection |
+| `model.py` | Model definition |
+| `datautils.py` | Data loading and preprocessing |
+| `server.py` | Federated learning server |
+| `client.py` | Federated learning client |
+| `global_model.pth` | Saved global model |
+| `Adult.csv`, `Children.csv`, `adolescent.csv`, `Young.csv` | Datasets for each client |
+| `requirements.txt` | Python libraries |
 
 ## ▶️ How to Run
 
