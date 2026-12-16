@@ -4,6 +4,7 @@ torchvision
 pandas
 numpy
 scikit-learn
+imbalanced-learn
 streamlit
 reportlab
 opencv-python-headless
