@@ -7,6 +7,10 @@ The system combines Machine Learning, Federated Learning, and a user-friendly St
 
 ---
 
+## Live demo
+
+https://autism-detection--federated-learning-dym9opnrw7tjmfmhh2egyz.streamlit.app
+
 ## 🚀 Features
 - 🔒 Privacy-preserving Federated Learning (FL)
 - 🧠 AI-based severity prediction
